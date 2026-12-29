@@ -4,5 +4,5 @@
 
 ### Important
 
-- For the WoW Forever preview, install **NEXT! 2.0** and **NEXT! Connect** alongside this plugin.
+- Install **NEXT! 2.0** and **NEXT! Connect** alongside this plugin. (WoW Forever, Classic Era)
 - Enable **Follow The Arrow** to target units from your current guide step.

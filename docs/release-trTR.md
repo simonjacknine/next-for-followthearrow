@@ -4,5 +4,5 @@
 
 ### Important
 
-- Bu eklentiyi WoW Forever’da denemek için **NEXT! 2.0** ve **NEXT! Connect** eklentilerini de kurun.
+- Bu eklentiyle birlikte **NEXT! 2.0** ve **NEXT! Connect** kur. (WoW Forever, Classic Era)
 - Rehberin geçerli adımındaki hedefleri seçmek için **Follow The Arrow** eklentisini etkinleştirin.

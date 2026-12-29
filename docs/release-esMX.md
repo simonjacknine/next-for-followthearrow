@@ -4,5 +4,5 @@
 
 ### Important
 
-- Para probar este complemento en WoW Forever, instálalo junto con **NEXT! 2.0** y **NEXT! Connect**.
+- Instala **NEXT! 2.0** y **NEXT! Connect** junto con este complemento. (WoW Forever, Classic Era)
 - Activa **Follow The Arrow** para seleccionar los objetivos del paso actual de la guía.

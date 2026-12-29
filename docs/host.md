@@ -1,6 +1,10 @@
 # Follow The Arrow guide targets
 
-Enable the targeting macro in Follow The Arrow and select a guide. The Next! alpha registers `guide:followthearrow` for **WoW Forever 16001**. Connect controls activation. The adapter checks that the host has finished loading and that both macro readers are available. It keeps the [legacy Retail exclusion](https://github.com/simonjacknine/next/blob/f8ca33fbacf14aca8d17c324d366c4e4a03fdace/QuestTargets/RestedXP.lua#L159-L163).
+Enable the targeting macro in Follow The Arrow and select a guide. The Next! alpha registers `guide:followthearrow`. Connect controls activation. The adapter checks that the host has finished loading and that both macro readers are available. It keeps the [legacy Retail exclusion](https://github.com/simonjacknine/next/blob/f8ca33fbacf14aca8d17c324d366c4e4a03fdace/QuestTargets/RestedXP.lua#L159-L163).
+
+**Client preview** · WoW Forever, Classic Era. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+The 0.5.3 TOC declares 11509 and 16001. Keep the existing Mainline exclusion for the separate Retail targeting macro.
 
 ## Host versions checked
 

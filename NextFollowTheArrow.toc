@@ -1,4 +1,4 @@
-## Interface: 16001
+## Interface: 16001, 11509
 ## Title: NEXT! for Follow The Arrow
 ## Category: Quests
 ## Notes: Select targets from Follow The Arrow with NEXT!.
